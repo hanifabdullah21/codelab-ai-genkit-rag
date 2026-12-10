@@ -25,9 +25,47 @@ import {
   getActivitiesForDestination,
   placesRetriever,
 } from './placesRetriever';
-import { ai } from './genkit.config';
+import { ai, GENERATION_MODEL } from './genkit.config';
 
 import { z } from 'genkit';
+
+/** Codelab = 3 cards; use ITINERARY_PLACES_LIMIT=3 when quota allows. */
+const PLACES_RETRIEVE_LIMIT = Number(process.env.ITINERARY_PLACES_LIMIT ?? 1);
+
+const GENERATE_PAUSE_MS = Number(
+  process.env.ITINERARY_GENERATE_PAUSE_MS ?? 2500,
+);
+
+function isVertexRateLimitError(err: unknown): boolean {
+  const msg = err instanceof Error ? err.message : String(err);
+  return msg.includes('429') || msg.includes('RESOURCE_EXHAUSTED');
+}
+
+async function withVertexRetry<T>(
+  label: string,
+  fn: () => Promise<T>,
+): Promise<T> {
+  const backoffMs = [10000, 30000, 60000, 120000];
+  let lastErr: unknown;
+  for (let attempt = 0; attempt <= backoffMs.length; attempt++) {
+    try {
+      return await fn();
+    } catch (err) {
+      lastErr = err;
+      if (!isVertexRateLimitError(err) || attempt === backoffMs.length) {
+        throw err;
+      }
+      const wait = backoffMs[attempt];
+      console.warn(
+        `[${label}] Vertex 429 — waiting ${wait / 1000}s before retry (${attempt + 1}/${backoffMs.length})`,
+      );
+      await new Promise((resolve) => setTimeout(resolve, wait));
+    }
+  }
+  throw lastErr;
+}
+
+const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 export const ItineraryGeneratorPromptInput = ai.defineSchema(
   'ItineraryGeneratorPromptInput',
@@ -53,12 +91,17 @@ const generateItinerary = async (request: string, place: Place) => {
     typeof Destination,
     z.ZodTypeAny
   >('itineraryGen');
-  const response = await itineraryGenerator({
-    request,
-    place: place.name,
-    placeDescription: place.knownFor,
-    activities,
-  });
+  const response = await withVertexRetry(`itineraryGen:${place.name}`, () =>
+    itineraryGenerator(
+      {
+        request,
+        place: place.name,
+        placeDescription: place.knownFor,
+        activities,
+      },
+      { model: GENERATION_MODEL },
+    ),
+  );
 
   const destination = response.output;
   if (!destination) {
@@ -84,34 +127,40 @@ export const itineraryFlow = ai.defineFlow(
     //     return '';
     //   }
     //   console.log('Generating image description...');
-    //   const images = tripDetails.imageUrls.map((url) => ({
-    //     media: { url },
-    //   }));
-    //   const response = await ai.generate({
-    //     model: 'vertexai/gemini-2.5-flash',
-    //     prompt: [
-    //       {
-    //         text: `Describe these image(s) in a detailed paragraph as though it was a tourist destination.
-    // Do not give the name of the location, only give a description of what you see in the image and what you think a tourist would like it described as in a dream vacation.`,
-    //       },
-    //       ...images,
-    //     ],
-    //   });
-    //   console.log('Image description generated:', response.text);
-    //   return response.text;
+    //   const imgDescriptionPrompt = await ai.prompt('imgDescription');
+    //   const response = await withVertexRetry('imgDescription', () =>
+    //     imgDescriptionPrompt(
+    //       { imageUrls: tripDetails.imageUrls },
+    //       { model: GENERATION_MODEL },
+    //     ),
+    //   );
+    //   const text = response.text ?? '';
+    //   console.log('Image description generated:', text);
+    //   return text;
     // });
+
+    const retrievalQuery = [tripDetails.request, imgDescription]
+      .join('\n')
+      .trim();
+    if (!retrievalQuery) {
+      throw new Error(
+        'Request text is required for place retrieval (embedding query cannot be empty).',
+      );
+    }
 
     const places = await ai.run(
       'Retrieve matching places',
       { imgDescription, request: tripDetails.request },
       async () => {
-        const docs = await ai.retrieve({
-          retriever: placesRetriever,
-          query: `${tripDetails.request}\n${imgDescription}`,
-          options: {
-            limit: 3,
-          },
-        });
+        const docs = await withVertexRetry('placesRetriever', () =>
+          ai.retrieve({
+            retriever: placesRetriever,
+            query: retrievalQuery,
+            options: {
+              limit: PLACES_RETRIEVE_LIMIT,
+            },
+          }),
+        );
         return docs.map((doc) => {
           const data = doc.toJSON();
           const place: Place = {
@@ -133,13 +182,18 @@ export const itineraryFlow = ai.defineFlow(
       },
     );
 
-    const itineraries = await Promise.all(
-      places.map((place, i) =>
-        ai.run(`Generate itinerary #${i + 1}`, () =>
-          generateItinerary(tripDetails.request, place),
-        ),
-      ),
-    );
+    const itineraries: (Destination | null)[] = [];
+    for (let i = 0; i < places.length; i++) {
+      if (i > 0 && GENERATE_PAUSE_MS > 0) {
+        await sleep(GENERATE_PAUSE_MS);
+      }
+      const place = places[i];
+      const itinerary = await ai.run(`Generate itinerary #${i + 1}`, () =>
+        generateItinerary(tripDetails.request, place),
+      );
+      itineraries.push(itinerary);
+    }
+
     return itineraries.filter((itinerary) => itinerary !== null);
   },
 );

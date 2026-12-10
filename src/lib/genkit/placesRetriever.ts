@@ -15,13 +15,13 @@
  */
 
 import { defineFirestoreRetriever } from '@genkit-ai/firebase';
-import { vertexAI } from '@genkit-ai/vertexai';
+import { vertexAI } from '@genkit-ai/google-genai';
 
 import { getApp, initializeApp } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
 
 import { Activity } from './types';
-import { ai, getProjectId } from './genkit.config';
+import { ai, getProjectId, VERTEX_LOCATION } from './genkit.config';
 
 function getOrInitApp() {
   try {
@@ -68,6 +68,8 @@ export const placesRetriever = ai.defineRetriever(
 //   vectorField: 'embedding',
 //   embedder: vertexAI.embedder('gemini-embedding-001', {
 //     outputDimensionality: 768,
+//     // Jakarta (asia-southeast2) returns 404 for this embedder on genkit-learn.
+//     location: process.env.VERTEX_EMBEDDING_LOCATION?.trim() || VERTEX_LOCATION,
 //   }),
 //   distanceMeasure: 'COSINE',
 // });
