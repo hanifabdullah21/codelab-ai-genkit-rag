@@ -232,6 +232,41 @@ npm run dev:next
 
 Buka [http://localhost:3000](http://localhost:3000). Coba **Temukan perjalanan impian saya** (data legacy masih hard-coded di beberapa halaman sampai Anda menyelesaikan bagian RAG).
 
+### (Opsional) Menambah atau mengubah data + embedding
+
+Jika Anda ingin memakai dataset sendiri (bukan hanya sampel codelab):
+
+1. Edit atau tambah file di folder **`load-firestore-data/data-origin/`**:
+   - `places.json` — field teks untuk RAG: **`knownFor`** (plus metadata tempat lainnya),
+   - `activities.json` — teks yang di-embed: **`description`**.
+
+2. Untuk **tempat**, salin dulu ke input embedder (skrip membaca **`load-firestore-data/data/places.json`**):
+
+   ```shell
+   cp load-firestore-data/data-origin/places.json load-firestore-data/data/places.json
+   ```
+
+3. Dengan **`GOOGLE_APPLICATION_CREDENTIALS`** sudah di-export dan billing/Vertex aktif, jalankan embedding (**`gemini-embedding-001`**, 768 dim → `embedding._values`):
+
+   ```shell
+   npm run embed:places -- YOUR_PROJECT_ID
+   npm run embed:activities -- YOUR_PROJECT_ID
+   ```
+
+   Hasil ada di **`load-firestore-data/data-embedding/`** (`places.json`, `activities.json`). Skrip melewati baris yang sudah punya vektor 768 (bisa dijalankan ulang setelah gagal di tengah).
+
+4. Salin ke folder impor Firestore, lalu impor seperti di atas:
+
+   ```shell
+   cp load-firestore-data/data-embedding/places.json load-firestore-data/data/places.json
+   cp load-firestore-data/data-embedding/activities.json load-firestore-data/data/activities.json
+   cd load-firestore-data && node index.js YOUR_PROJECT_ID
+   ```
+
+   Pastikan aktivitas memakai field **`destination`** (slug tempat di `places.ref`) sesuai kode RAG — bukan hanya `destinationRef`, jika JSON Anda masih memakai nama itu.
+
+   **Catatan:** Vektor kosong (`embedding._values: []`) membuat `index.js` gagal dengan *zero length vector*; hanya impor dokumen yang sudah ter-embed atau hapus field `embedding` jika tidak dipakai.
+
 ---
 
 ## 5. Mempelajari AI generatif dengan Genkit

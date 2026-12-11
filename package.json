@@ -12,6 +12,9 @@
     "dev": "genkit start -- npx nodemon --ext prompt --watch prompts --exec next dev",
     "dev:next": "next dev",
     "dev:genkit": "genkit start -- npx nodemon --ext prompt --watch prompts --exec \"tsx --watch src/index.ts\"",
+    "embed:places": "node load-firestore-data/embed-places.mjs",
+    "embed:activities": "node load-firestore-data/embed-activities.mjs",
+    "embed:continue": "node load-firestore-data/embed-continue.mjs",
     "lint": "next lint"
   },
   "dependencies": {

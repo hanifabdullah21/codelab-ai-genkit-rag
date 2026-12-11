@@ -5,12 +5,16 @@
   "main": "index.js",
   "scripts": {
     "build": "tsc",
+    "embed:places": "node embed-places.mjs",
+    "embed:activities": "node embed-activities.mjs",
+    "embed:continue": "node embed-continue.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Firebase Team",
   "license": "Apache-2.0",
   "dependencies": {
-    "firebase-admin": "^12.2.0"
+    "firebase-admin": "^12.2.0",
+    "google-auth-library": "^9.14.2"
   },
   "devDependencies": {
     "typescript": "^5.5.3"

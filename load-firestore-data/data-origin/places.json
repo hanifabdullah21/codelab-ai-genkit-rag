@@ -1,0 +1,992 @@
+[
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "ref": "kota-semarang",
+    "knownFor": "Kota Semarang di Jawa Tengah menawarkan wisata sejarah, religi, museum, alam, rekreasi keluarga. Daya tarik pilihan mencakup Lawang Sewu (sejarah perkeretaapian dan lorong gedung kolonial); Kota Lama Semarang (bangunan kolonial dan jalan bersejarah); Sam Poo Kong (kompleks klenteng dan warisan Laksamana Cheng Ho); Museum Ranggawarsita (koleksi sejarah dan kebudayaan Jawa Tengah); Goa Kreo (gua alami, kera dan panorama Waduk Jatibarang). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://visitjawatengah.jatengprov.go.id/assets/images/116193de-c513-44a2-ac4d-6e2ba197d53b2.jpg",
+    "name": "Kota Semarang",
+    "tags": [
+      "Sejarah",
+      "Religi",
+      "Museum",
+      "Alam",
+      "Rekreasi Keluarga",
+      "Pantai",
+      "Wisata Perkotaan",
+      "Budaya"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "ref": "kota-surakarta",
+    "knownFor": "Kota Surakarta di Jawa Tengah menawarkan wisata sejarah, budaya, museum, kuliner, belanja. Daya tarik pilihan mencakup Keraton Kasunanan Surakarta (warisan kerajaan dan arsitektur Jawa); Pura Mangkunegaran (kompleks istana dan budaya Jawa); Pasar Gede (pasar tradisional dan kuliner Solo); Pasar Klewer (perdagangan batik dan tekstil); Kampung Batik Laweyan (tradisi batik dan rumah saudagar). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://asset.kompas.com/crops/SV52oEr7cPIfncEO6bp2tLHMrS4%3D/0x0%3A780x520/780x390/data/photo/2019/09/16/5d7f65d83d0b9.jpg",
+    "name": "Kota Surakarta",
+    "tags": [
+      "Sejarah",
+      "Budaya",
+      "Museum",
+      "Kuliner",
+      "Belanja",
+      "Rekreasi Keluarga",
+      "Religi"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "ref": "kabupaten-magelang",
+    "knownFor": "Kabupaten Magelang di Jawa Tengah menawarkan wisata sejarah, alam, budaya, air terjun, rekreasi keluarga. Daya tarik pilihan mencakup Candi Borobudur (relief dan arsitektur candi Buddha); Candi Mendut (arca Buddha dan peninggalan Mataram kuno); Candi Pawon (candi batu dan ukiran kuno); Gereja Ayam Bukit Rhema (bangunan berbentuk burung dan panorama bukit); Punthuk Setumbu (pemandangan matahari terbit kawasan Borobudur). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://www.indonesiashoreexcursions.com/storage/app/uploads/public/682/387/487/6823874877f1d191626446.jpeg",
+    "name": "Kabupaten Magelang",
+    "tags": [
+      "Sejarah",
+      "Alam",
+      "Budaya",
+      "Air Terjun",
+      "Rekreasi Keluarga"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "ref": "kabupaten-wonosobo",
+    "knownFor": "Kabupaten Wonosobo di Jawa Tengah menawarkan wisata danau, alam, budaya, pendakian, rekreasi keluarga. Daya tarik pilihan mencakup Telaga Warna Dieng (danau vulkanik dengan warna air yang beragam); Telaga Pengilon (danau dan panorama dataran tinggi); Bukit Sikunir (panorama matahari terbit di Sembungan); Telaga Cebong (danau di Desa Sembungan); Kebun Teh Tambi (hamparan perkebunan teh). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://www.cimbniaga.co.id/content/dam/cimb/inspirasi/telaga-warna-wonosoboo.webp",
+    "name": "Kabupaten Wonosobo",
+    "tags": [
+      "Danau",
+      "Alam",
+      "Budaya",
+      "Pendakian",
+      "Rekreasi Keluarga",
+      "Kuliner"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Tengah",
+    "ref": "kabupaten-jepara",
+    "knownFor": "Kabupaten Jepara di Jawa Tengah menawarkan wisata pantai, bahari, alam, museum, sejarah. Daya tarik pilihan mencakup Pantai Kartini (pesisir dan kawasan rekreasi); Pantai Bandengan (pantai berpasir dan laut dangkal); Museum RA Kartini (sejarah perjuangan Kartini); Benteng Portugis (peninggalan pertahanan di pesisir); Pantai Bondo (pesisir dan suasana desa nelayan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://visitjawatengah.jatengprov.go.id/assets/images/73b9eeec-e7af-49e1-90dd-cbdfaf6f540a.jpg",
+    "name": "Kabupaten Jepara",
+    "tags": [
+      "Pantai",
+      "Bahari",
+      "Alam",
+      "Museum",
+      "Sejarah"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "DI Yogyakarta",
+    "ref": "kota-yogyakarta",
+    "knownFor": "Kota Yogyakarta di DI Yogyakarta menawarkan wisata sejarah, museum, belanja, satwa, wisata perkotaan. Daya tarik pilihan mencakup Keraton Yogyakarta (istana dan tradisi Kesultanan Yogyakarta); Taman Sari (kompleks taman air kerajaan); Malioboro (pertokoan dan suasana jalan ikonik); Pasar Beringharjo (batik, jajanan dan perdagangan tradisional); Benteng Vredeburg (sejarah perjuangan dalam benteng kolonial). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Yogyakarta_Indonesia_Tugu-Yogyakarta-02.jpg",
+    "name": "Kota Yogyakarta",
+    "tags": [
+      "Sejarah",
+      "Museum",
+      "Belanja",
+      "Satwa",
+      "Wisata Perkotaan"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "DI Yogyakarta",
+    "ref": "kabupaten-sleman",
+    "knownFor": "Kabupaten Sleman di DI Yogyakarta menawarkan wisata sejarah, museum, rekreasi keluarga, alam, budaya. Daya tarik pilihan mencakup Candi Prambanan (kompleks candi Hindu dan relief Ramayana); Candi Ratu Boko (situs purbakala dengan panorama perbukitan); Candi Sambisari (candi Hindu di bawah permukaan tanah sekitar); Museum Ullen Sentalu (seni dan sejarah budaya Jawa); Kaliurang (udara pegunungan dan panorama Merapi). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/720x0/webp/photo/2024/05/22/4171065286.jpg",
+    "name": "Kabupaten Sleman",
+    "tags": [
+      "Sejarah",
+      "Museum",
+      "Rekreasi Keluarga",
+      "Alam",
+      "Budaya"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "DI Yogyakarta",
+    "ref": "kabupaten-bantul",
+    "knownFor": "Kabupaten Bantul di DI Yogyakarta menawarkan wisata alam, pantai, budaya, kuliner, sejarah. Daya tarik pilihan mencakup Pantai Parangtritis (pantai selatan dan gumuk pasir); Gumuk Pasir Parangkusumo (formasi bukit pasir pesisir); Hutan Pinus Mangunan (tegakan pinus dan udara perbukitan); Kebun Buah Mangunan (panorama lembah dan perbukitan); Puncak Becici (hutan pinus dan pemandangan dari bukit). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Parangtritis_Beach%2C_Bantul%2C_Yogyakarta_01.JPG",
+    "name": "Kabupaten Bantul",
+    "tags": [
+      "Alam",
+      "Pantai",
+      "Budaya",
+      "Kuliner",
+      "Sejarah"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "DI Yogyakarta",
+    "ref": "kabupaten-gunungkidul",
+    "knownFor": "Kabupaten Gunungkidul di DI Yogyakarta menawarkan wisata pantai, petualangan, air terjun, pendakian, danau. Daya tarik pilihan mencakup Pantai Indrayanti (pasir putih dan tebing karst); Pantai Baron (teluk dan pertemuan sungai dengan laut); Pantai Kukup (pantai karang dan panorama laut); Pantai Krakal (hamparan pasir dan batu karang); Pantai Wediombo (teluk berbatu dan lanskap pesisir). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://superlive.id/storage/superadventure/2018/05/04/1c9f5ddfe650.jpg",
+    "name": "Kabupaten Gunungkidul",
+    "tags": [
+      "Pantai",
+      "Petualangan",
+      "Air Terjun",
+      "Pendakian",
+      "Danau"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "ref": "kota-bandung",
+    "knownFor": "Kota Bandung di Jawa Barat menawarkan wisata rekreasi keluarga, sejarah, museum, wisata perkotaan, seni. Daya tarik pilihan mencakup Gedung Sate (arsitektur ikonik pemerintahan Jawa Barat); Museum Geologi (fosil, batuan dan sejarah bumi); Jalan Braga (bangunan lama dan suasana pusat kota); Museum Konferensi Asia Afrika (sejarah diplomasi Asia Afrika); Alun-Alun Bandung (ruang publik di pusat kota). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://akcdn.detik.net.id/visual/2023/04/08/rekomendasi-tempat-wisata-di-kota-bandung-cocok-untuk-keluarga-foto-instagram-infobandungkota_169.jpeg?q=90&w=700",
+    "name": "Kota Bandung",
+    "tags": [
+      "Rekreasi Keluarga",
+      "Sejarah",
+      "Museum",
+      "Wisata Perkotaan",
+      "Seni",
+      "Alam"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "ref": "kabupaten-bandung-barat",
+    "knownFor": "Kabupaten Bandung Barat di Jawa Barat menawarkan wisata rekreasi keluarga, alam, kuliner, museum, air terjun. Daya tarik pilihan mencakup Farmhouse Lembang (rekreasi keluarga bertema perdesaan); Floating Market Lembang (kuliner dan rekreasi di kawasan danau); The Great Asia Africa (replika arsitektur berbagai negara); Orchid Forest Cikole (hutan pinus dan koleksi anggrek); Observatorium Bosscha (sejarah pengamatan astronomi). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Floating_Market_Lembang_%2827031698372%29.jpg",
+    "name": "Kabupaten Bandung Barat",
+    "tags": [
+      "Rekreasi Keluarga",
+      "Alam",
+      "Kuliner",
+      "Museum",
+      "Air Terjun",
+      "Petualangan"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "ref": "kabupaten-bandung",
+    "knownFor": "Kabupaten Bandung di Jawa Barat menawarkan wisata rekreasi keluarga, alam, danau, budaya. Daya tarik pilihan mencakup Kawah Putih (danau kawah vulkanik berwarna pucat); Situ Patenggang (danau dan kebun teh Ciwidey); Ranca Upas (kawasan alam dan penangkaran rusa); Glamping Lakeside Rancabali (panorama danau dan perkebunan teh); Kebun Teh Rancabali (hamparan teh di dataran tinggi). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Kawah_Putih_Ciwidey.jpg",
+    "name": "Kabupaten Bandung",
+    "tags": [
+      "Rekreasi Keluarga",
+      "Alam",
+      "Danau",
+      "Budaya"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "ref": "kota-bogor",
+    "knownFor": "Kota Bogor di Jawa Barat menawarkan wisata museum, wisata perkotaan, alam, kuliner, rekreasi keluarga. Daya tarik pilihan mencakup Kebun Raya Bogor (koleksi tumbuhan dan pohon bersejarah); Museum Zoologi Bogor (koleksi satwa dan spesimen zoologi); Museum Nasional Sejarah Alam Indonesia (hubungan manusia dan lingkungan alam); Museum Pembela Tanah Air (sejarah perjuangan kemerdekaan); Taman Kencana (taman kota dan kawasan lama). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://4.bp.blogspot.com/-mJtUYwCs7Nk/XIZ79P33zlI/AAAAAAAAA8U/Hhm9-ic5eQccM6rhxWTN7YW4DwVWptH3QCLcBGAs/s1600/kebun%2Braya%2Bbogor.jpg",
+    "name": "Kota Bogor",
+    "tags": [
+      "Museum",
+      "Wisata Perkotaan",
+      "Alam",
+      "Kuliner",
+      "Rekreasi Keluarga",
+      "Budaya",
+      "Sejarah"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "ref": "kabupaten-bogor",
+    "knownFor": "Kabupaten Bogor di Jawa Barat menawarkan wisata air terjun, rekreasi keluarga, alam, satwa, budaya. Daya tarik pilihan mencakup Taman Safari Indonesia Cisarua (satwa dan edukasi konservasi); Taman Wisata Matahari (rekreasi keluarga dan kawasan wisata Puncak); Kebun Teh Gunung Mas (perkebunan teh kawasan Puncak); Curug Cilember (air terjun dan hutan); Curug Nangka (air terjun di lereng Salak). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://assets.pasundanekspres.co/main/2024/07/IMG_20240706_223948-1-1200x675.webp",
+    "name": "Kabupaten Bogor",
+    "tags": [
+      "Air Terjun",
+      "Rekreasi Keluarga",
+      "Alam",
+      "Satwa",
+      "Budaya",
+      "Danau"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Barat",
+    "ref": "kabupaten-pangandaran",
+    "knownFor": "Kabupaten Pangandaran di Jawa Barat menawarkan wisata pantai, petualangan, alam. Daya tarik pilihan mencakup Pantai Pangandaran (pesisir dan aktivitas rekreasi pantai); Pantai Batu Hiu (tebing dan panorama Samudra Hindia); Pantai Batu Karas (teluk dan ombak untuk wisata selancar); Green Canyon Cukang Taneuh (ngarai sungai dan tebing kapur); Taman Wisata Alam Pananjung (hutan pesisir dan satwa liar). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pantai_Pangandaran.jpg",
+    "name": "Kabupaten Pangandaran",
+    "tags": [
+      "Pantai",
+      "Petualangan",
+      "Alam"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "DKI Jakarta",
+    "ref": "kota-jakarta-pusat",
+    "knownFor": "Kota Jakarta Pusat di DKI Jakarta menawarkan wisata museum, seni, religi, belanja, sejarah. Daya tarik pilihan mencakup Monumen Nasional (monumen kemerdekaan dan sejarah nasional); Museum Nasional Indonesia (koleksi arkeologi dan budaya Nusantara); Galeri Nasional Indonesia (pameran seni rupa); Masjid Istiqlal (arsitektur masjid nasional); Gereja Katedral Jakarta (arsitektur neo-Gotik dan sejarah gereja). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Jakarta_-_National_Monument.jpg",
+    "name": "Kota Jakarta Pusat",
+    "tags": [
+      "Museum",
+      "Seni",
+      "Religi",
+      "Belanja",
+      "Sejarah",
+      "Rekreasi Keluarga"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "DKI Jakarta",
+    "ref": "kota-jakarta-barat",
+    "knownFor": "Kota Jakarta Barat di DKI Jakarta menawarkan wisata museum, sejarah, kuliner, religi, seni. Daya tarik pilihan mencakup Museum Fatahillah (sejarah Batavia dan Jakarta); Museum Wayang (koleksi wayang Nusantara); Museum Bank Indonesia (sejarah uang dan perbankan); Museum Bank Mandiri (sejarah perbankan dan arsitektur kolonial); Museum Seni Rupa dan Keramik (koleksi karya seni dan keramik). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fatahillah_Square.JPG",
+    "name": "Kota Jakarta Barat",
+    "tags": [
+      "Museum",
+      "Sejarah",
+      "Kuliner",
+      "Religi",
+      "Seni"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "DKI Jakarta",
+    "ref": "kota-jakarta-utara",
+    "knownFor": "Kota Jakarta Utara di DKI Jakarta menawarkan wisata satwa, alam, rekreasi keluarga, pantai, seni. Daya tarik pilihan mencakup Dunia Fantasi (wahana taman hiburan Ancol); Sea World Ancol (keanekaragaman satwa air); Ocean Dream Samudra (edukasi satwa perairan); Pantai Ancol (rekreasi pesisir perkotaan); Pasar Seni Ancol (karya seni dan kerajinan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ancol_beach.jpg",
+    "name": "Kota Jakarta Utara",
+    "tags": [
+      "Satwa",
+      "Alam",
+      "Rekreasi Keluarga",
+      "Pantai",
+      "Seni",
+      "Museum",
+      "Sejarah",
+      "Kuliner"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "ref": "kota-surabaya",
+    "knownFor": "Kota Surabaya di Jawa Timur menawarkan wisata museum, sejarah, satwa, wisata perkotaan, religi. Daya tarik pilihan mencakup Tugu Pahlawan (monumen perjuangan 10 November); Museum Sepuluh Nopember (sejarah pertempuran Surabaya); Museum Surabaya (sejarah kota dan koleksi benda bersejarah di Gedung Siola); Monumen Kapal Selam (kapal selam dan sejarah maritim); Kebun Binatang Surabaya (satwa dan edukasi lingkungan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Tugu_Pahlawan_Surabaya.jpg",
+    "name": "Kota Surabaya",
+    "tags": [
+      "Museum",
+      "Sejarah",
+      "Satwa",
+      "Wisata Perkotaan",
+      "Religi",
+      "Alam",
+      "Rekreasi Keluarga"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "ref": "kota-batu",
+    "knownFor": "Kota Batu di Jawa Timur menawarkan wisata rekreasi keluarga, satwa, museum, air terjun, wisata perkotaan. Daya tarik pilihan mencakup Jatim Park 1 (wahana edukasi dan rekreasi); Jatim Park 2 Batu Secret Zoo (satwa dan pembelajaran konservasi); Museum Angkut (koleksi kendaraan dan sejarah transportasi); Jatim Park 3 Dino Park (rekreasi bertema dinosaurus); Batu Night Spectacular (wahana rekreasi malam). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jatim_Park_Carnival.jpg",
+    "name": "Kota Batu",
+    "tags": [
+      "Rekreasi Keluarga",
+      "Satwa",
+      "Museum",
+      "Air Terjun",
+      "Wisata Perkotaan",
+      "Alam"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "ref": "kabupaten-banyuwangi",
+    "knownFor": "Kabupaten Banyuwangi di Jawa Timur menawarkan wisata pantai, bahari, alam, pendakian, satwa. Daya tarik pilihan mencakup Kawah Ijen jalur Paltuding (kawah vulkanik dan lanskap pegunungan); Pantai Pulau Merah (pantai dan bukit kecil di lepas pantai); Pantai Plengkung (ombak samudra dan hutan pesisir); Pantai Sukamade (habitat penyu dan konservasi); Bangsring Underwater (ekosistem laut dan konservasi terumbu). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ijen_crater.jpg",
+    "name": "Kabupaten Banyuwangi",
+    "tags": [
+      "Pantai",
+      "Bahari",
+      "Alam",
+      "Pendakian",
+      "Satwa",
+      "Budaya"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Jawa Timur",
+    "ref": "kabupaten-probolinggo",
+    "knownFor": "Kabupaten Probolinggo di Jawa Timur menawarkan wisata alam, pantai, danau, air terjun, bahari. Daya tarik pilihan mencakup Laut Pasir Bromo akses Cemoro Lawang (hamparan pasir vulkanik Tengger); Bukit Mentigen (panorama Bromo dan matahari terbit); Seruni Point (titik pandang pegunungan Tengger); Air Terjun Madakaripura (air terjun di tebing tinggi); Pantai Bentar (pesisir dan pemandangan laut). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kawasan_Gunung_Bromo.jpg",
+    "name": "Kabupaten Probolinggo",
+    "tags": [
+      "Alam",
+      "Pantai",
+      "Danau",
+      "Air Terjun",
+      "Bahari",
+      "Sejarah"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kota-denpasar",
+    "knownFor": "Kota Denpasar di Bali menawarkan wisata pantai, museum, belanja, religi, seni. Daya tarik pilihan mencakup Pantai Sanur (pesisir timur dan jalur pejalan kaki); Pantai Sindhu (pesisir Sanur dan pemandangan pagi); Pantai Mertasari (pesisir dan suasana rekreasi); Museum Bali (koleksi sejarah dan budaya Bali); Monumen Bajra Sandhi (sejarah perjuangan masyarakat Bali). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Bajra_Sandhi_Monument%2C_Denpasar%2C_July_2016.jpg",
+    "name": "Kota Denpasar",
+    "tags": [
+      "Pantai",
+      "Museum",
+      "Belanja",
+      "Religi",
+      "Seni",
+      "Wisata Perkotaan"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kabupaten-badung",
+    "knownFor": "Kabupaten Badung di Bali menawarkan wisata pantai, religi, seni, kuliner. Daya tarik pilihan mencakup Pantai Kuta (pantai berpasir dan matahari terbenam); Pantai Legian (pesisir dan ombak); Pantai Seminyak (pantai dan suasana rekreasi); Pura Luhur Uluwatu (pura di tebing laut); Pantai Padang Padang (teluk kecil dan tebing batu). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kuta_Beach_Bali.jpg",
+    "name": "Kabupaten Badung",
+    "tags": [
+      "Pantai",
+      "Religi",
+      "Seni",
+      "Kuliner"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kabupaten-gianyar",
+    "knownFor": "Kabupaten Gianyar di Bali menawarkan wisata sejarah, satwa, belanja, seni, alam. Daya tarik pilihan mencakup Sacred Monkey Forest Ubud (hutan suci dan habitat monyet); Puri Saren Ubud (arsitektur puri dan budaya Bali); Pasar Seni Ubud (kerajinan dan produk lokal); Museum Puri Lukisan (koleksi seni rupa Bali); Terasering Tegallalang (lanskap sawah terasering). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rice_terraces_in_Tagallalang%2C_Gianyar.jpg",
+    "name": "Kabupaten Gianyar",
+    "tags": [
+      "Sejarah",
+      "Satwa",
+      "Belanja",
+      "Seni",
+      "Alam",
+      "Religi",
+      "Air Terjun"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kabupaten-tabanan",
+    "knownFor": "Kabupaten Tabanan di Bali menawarkan wisata religi, alam, pantai, danau, kuliner. Daya tarik pilihan mencakup Pura Tanah Lot (pura di batu karang pesisir); Pura Ulun Danu Beratan (pura di tepian danau); Danau Beratan (danau pegunungan Bedugul); Kebun Raya Bali (koleksi tumbuhan pegunungan); Jatiluwih (terasering sawah dan sistem subak). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pura_Tanah_Lot.jpg",
+    "name": "Kabupaten Tabanan",
+    "tags": [
+      "Religi",
+      "Alam",
+      "Pantai",
+      "Danau",
+      "Kuliner",
+      "Air Terjun",
+      "Museum"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kabupaten-karangasem",
+    "knownFor": "Kabupaten Karangasem di Bali menawarkan wisata religi, sejarah, bahari, alam, budaya. Daya tarik pilihan mencakup Pura Besakih (kompleks pura di lereng Agung); Tirta Gangga (taman air kerajaan); Taman Ujung (taman kerajaan dan kolam); Desa Tenganan Pegringsingan (tradisi Bali Aga dan tenun); Pantai Amed (pesisir dan keanekaragaman bawah laut). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tirta_Gangga%2C_Karangasem%2C_Bali.jpg",
+    "name": "Kabupaten Karangasem",
+    "tags": [
+      "Religi",
+      "Sejarah",
+      "Bahari",
+      "Alam",
+      "Budaya",
+      "Pantai"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kabupaten-klungkung",
+    "knownFor": "Kabupaten Klungkung di Bali menawarkan wisata alam, bahari, pantai, sejarah, religi. Daya tarik pilihan mencakup Kelingking Beach (tebing berbentuk khas dan panorama laut); Broken Beach (lengkungan batu dan teluk alami); Angel Billabong (formasi kolam pasang surut di tebing); Crystal Bay (teluk dan perairan terumbu); Pantai Atuh (pantai dan pulau karang). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Kelingking_Beach%2C_Nusa_Penida.jpg",
+    "name": "Kabupaten Klungkung",
+    "tags": [
+      "Alam",
+      "Bahari",
+      "Pantai",
+      "Sejarah",
+      "Religi"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kabupaten-buleleng",
+    "knownFor": "Kabupaten Buleleng di Bali menawarkan wisata air terjun, danau, pantai, religi, rekreasi keluarga. Daya tarik pilihan mencakup Pantai Lovina (pesisir utara dan wisata lumba-lumba); Air Terjun Gitgit (air terjun di lingkungan tropis); Air Terjun Sekumpul (gugusan air terjun di lembah); Air Terjun Aling-Aling (air terjun dan vegetasi Sambangan); Air Terjun Banyumala (air terjun kembar dan kolam alami). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Pantai_Lovina.jpg",
+    "name": "Kabupaten Buleleng",
+    "tags": [
+      "Air Terjun",
+      "Danau",
+      "Pantai",
+      "Religi",
+      "Rekreasi Keluarga",
+      "Bahari"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Bali",
+    "ref": "kabupaten-bangli",
+    "knownFor": "Kabupaten Bangli di Bali menawarkan wisata budaya, alam, pendakian, danau, religi. Daya tarik pilihan mencakup Gunung Batur (gunung api dan panorama kaldera); Danau Batur (danau kaldera); Desa Penglipuran (tata desa tradisional Bali); Hutan Bambu Penglipuran (tegakan bambu dan jalur pejalan kaki); Pura Ulun Danu Batur (pura penting bagi tradisi subak). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Lake_Batur%2C_Bali.jpg",
+    "name": "Kabupaten Bangli",
+    "tags": [
+      "Budaya",
+      "Alam",
+      "Pendakian",
+      "Danau",
+      "Religi",
+      "Museum",
+      "Rekreasi Keluarga",
+      "Air Terjun"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "ref": "kabupaten-lombok-utara",
+    "knownFor": "Kabupaten Lombok Utara di Nusa Tenggara Barat menawarkan wisata bahari, air terjun, pantai, budaya, religi. Daya tarik pilihan mencakup Gili Trawangan (pulau kecil dan kehidupan laut); Gili Meno (pesisir tenang dan terumbu karang); Gili Air (pantai dan perairan tropis); Air Terjun Sendang Gile (air terjun di kaki Rinjani); Air Terjun Tiu Kelep (air terjun dan jalur hutan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Gili_Trawangan.jpg",
+    "name": "Kabupaten Lombok Utara",
+    "tags": [
+      "Bahari",
+      "Air Terjun",
+      "Pantai",
+      "Budaya",
+      "Religi",
+      "Alam"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "ref": "kabupaten-lombok-tengah",
+    "knownFor": "Kabupaten Lombok Tengah di Nusa Tenggara Barat menawarkan wisata pantai, budaya, alam, air terjun. Daya tarik pilihan mencakup Pantai Kuta Mandalika (pesisir dan lanskap bukit); Pantai Tanjung Aan (teluk berpasir dan perbukitan); Bukit Merese (panorama garis pantai Mandalika); Pantai Selong Belanak (teluk berpasir dan ombak); Pantai Mawun (teluk di antara perbukitan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Pantai_Tanjung_AAN.jpg",
+    "name": "Kabupaten Lombok Tengah",
+    "tags": [
+      "Pantai",
+      "Budaya",
+      "Alam",
+      "Air Terjun"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Barat",
+    "ref": "kabupaten-lombok-timur",
+    "knownFor": "Kabupaten Lombok Timur di Nusa Tenggara Barat menawarkan wisata budaya, pendakian, pantai, bahari, alam. Daya tarik pilihan mencakup Sembalun Lawang (desa pegunungan dan pertanian); Bukit Pergasingan (jalur pendakian dan panorama sawah); Gunung Rinjani jalur Sembalun (pendakian gunung dan lanskap vulkanik); Pantai Tangsi (pantai berpasir merah muda); Tanjung Ringgit (tebing pesisir dan panorama laut). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Panorama_Sembalun.jpg",
+    "name": "Kabupaten Lombok Timur",
+    "tags": [
+      "Budaya",
+      "Pendakian",
+      "Pantai",
+      "Bahari",
+      "Alam",
+      "Air Terjun"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Nusa Tenggara Timur",
+    "ref": "kabupaten-manggarai-barat",
+    "knownFor": "Kabupaten Manggarai Barat di Nusa Tenggara Timur menawarkan wisata bahari, satwa, petualangan, pendakian, pantai. Daya tarik pilihan mencakup Pulau Komodo (habitat komodo dan lanskap savana); Pulau Rinca (habitat komodo dan perbukitan); Pulau Padar (jalur bukit dan panorama tiga teluk); Pink Beach Komodo (pantai berpasir merah muda); Manta Point Komodo (habitat pari manta di perairan terbuka). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Padar_Island%2C_Komodo.jpg",
+    "name": "Kabupaten Manggarai Barat",
+    "tags": [
+      "Bahari",
+      "Satwa",
+      "Petualangan",
+      "Pendakian",
+      "Pantai",
+      "Alam"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sumatera Utara",
+    "ref": "kota-medan",
+    "knownFor": "Kota Medan di Sumatera Utara menawarkan wisata sejarah, religi, museum, wisata perkotaan, kuliner. Daya tarik pilihan mencakup Istana Maimun (warisan Kesultanan Deli); Masjid Raya Al Mashun (arsitektur masjid bersejarah); Tjong A Fie Mansion (rumah saudagar dan sejarah multikultural); Museum Negeri Sumatera Utara (koleksi sejarah dan budaya daerah); Rahmat International Wildlife Museum (koleksi spesimen dan edukasi satwa). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Maimun_Palace_Medan_Indonesia.jpg",
+    "name": "Kota Medan",
+    "tags": [
+      "Sejarah",
+      "Religi",
+      "Museum",
+      "Wisata Perkotaan",
+      "Kuliner"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sumatera Utara",
+    "ref": "kabupaten-samosir",
+    "knownFor": "Kabupaten Samosir di Sumatera Utara menawarkan wisata alam, danau, budaya, sejarah, museum. Daya tarik pilihan mencakup Desa Tomok (sejarah Batak dan makam Raja Sidabutar); Huta Siallagan (permukiman adat dan kursi batu); Museum Huta Bolon Simanindo (rumah adat dan budaya Batak); Bukit Holbung (perbukitan dan panorama Danau Toba); Pantai Pasir Putih Parbaba (pantai danau dan rekreasi). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Samosir_Island_-_Lake_Toba.jpg",
+    "name": "Kabupaten Samosir",
+    "tags": [
+      "Alam",
+      "Danau",
+      "Budaya",
+      "Sejarah",
+      "Museum",
+      "Air Terjun",
+      "Pendakian",
+      "Rekreasi Keluarga"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sumatera Barat",
+    "ref": "kota-padang",
+    "knownFor": "Kota Padang di Sumatera Barat menawarkan wisata pantai, sejarah, museum, religi, alam. Daya tarik pilihan mencakup Pantai Padang (pesisir kota dan panorama matahari terbenam); Pantai Air Manis (pantai dan legenda Malin Kundang); Pantai Pasir Jambak (pesisir dan pohon kelapa); Jembatan Siti Nurbaya (landmark di atas Batang Arau); Kota Tua Padang (bangunan lama dan sejarah perdagangan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pantai_Air_Manis_harmoni_biru_laut_dan_hijau_pesisir_Kota_Padang.jpg",
+    "name": "Kota Padang",
+    "tags": [
+      "Pantai",
+      "Sejarah",
+      "Museum",
+      "Religi",
+      "Alam",
+      "Kuliner"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sumatera Barat",
+    "ref": "kota-bukittinggi",
+    "knownFor": "Kota Bukittinggi di Sumatera Barat menawarkan wisata sejarah, museum, alam, satwa, belanja. Daya tarik pilihan mencakup Jam Gadang (menara jam dan landmark kota); Ngarai Sianok kawasan Panorama (lembah curam dan panorama perbukitan); Lobang Jepang (terowongan bersejarah masa pendudukan Jepang); Benteng Fort de Kock (situs pertahanan kolonial); Taman Margasatwa dan Budaya Kinantan (satwa dan budaya Minangkabau). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Jam_Gadang_Bukittinggi.jpg",
+    "name": "Kota Bukittinggi",
+    "tags": [
+      "Sejarah",
+      "Museum",
+      "Alam",
+      "Satwa",
+      "Belanja",
+      "Kuliner"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Kepulauan Bangka Belitung",
+    "ref": "kabupaten-belitung",
+    "knownFor": "Kabupaten Belitung di Kepulauan Bangka Belitung menawarkan wisata pantai, bahari, danau, museum, alam. Daya tarik pilihan mencakup Pantai Tanjung Tinggi (batu granit besar dan pasir putih); Pantai Tanjung Kelayang (pesisir granit dan akses wisata pulau); Pulau Lengkuas (mercusuar dan perairan tropis); Pulau Batu Berlayar (batu granit di pulau kecil); Pulau Kepayang (pesisir pulau dan perairan jernih). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Pantai_Tanjung_Tinggi%2C_Belitung.jpg",
+    "name": "Kabupaten Belitung",
+    "tags": [
+      "Pantai",
+      "Bahari",
+      "Danau",
+      "Museum",
+      "Alam",
+      "Budaya"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Kepulauan Riau",
+    "ref": "kota-batam",
+    "knownFor": "Kota Batam di Kepulauan Riau menawarkan wisata pantai, sejarah, religi, rekreasi keluarga, belanja. Daya tarik pilihan mencakup Jembatan Barelang (landmark penghubung pulau); Pantai Melayu Rempang (pesisir berpasir dan laut); Pantai Viovio (pesisir Pulau Galang); Pantai Nongsa (pemandangan laut dan pesisir); Kampung Vietnam Galang (jejak sejarah pengungsi Vietnam). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Barelang_Bridge%2C_Batam.jpg",
+    "name": "Kota Batam",
+    "tags": [
+      "Pantai",
+      "Sejarah",
+      "Religi",
+      "Rekreasi Keluarga",
+      "Belanja"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Kepulauan Riau",
+    "ref": "kabupaten-bintan",
+    "knownFor": "Kabupaten Bintan di Kepulauan Riau menawarkan wisata pantai, danau, rekreasi keluarga, alam, pendakian. Daya tarik pilihan mencakup Pantai Trikora (pantai berpasir dan batu granit); Lagoi Bay (pesisir dan rekreasi kawasan Lagoi); Treasure Bay Bintan (laguna rekreasi buatan); Gurun Pasir Busung (bentang pasir bekas penambangan); Telaga Biru Busung (kolam bekas tambang berwarna biru). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Trikora_Beach.jpg",
+    "name": "Kabupaten Bintan",
+    "tags": [
+      "Pantai",
+      "Danau",
+      "Rekreasi Keluarga",
+      "Alam",
+      "Pendakian",
+      "Air Terjun",
+      "Budaya"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Aceh",
+    "ref": "kota-banda-aceh",
+    "knownFor": "Kota Banda Aceh di Aceh menawarkan wisata sejarah, religi, museum, rekreasi keluarga, belanja. Daya tarik pilihan mencakup Masjid Raya Baiturrahman (arsitektur masjid dan sejarah Aceh); Museum Tsunami Aceh (edukasi kebencanaan dan ingatan tsunami); Museum Aceh (sejarah dan rumah tradisional Aceh); Kapal PLTD Apung (situs pengingat tsunami); Kapal di Atas Rumah Lampulo (jejak bencana dan kisah penyintas). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Masjid_Raya_Baiturrahman_di_Banda_Aceh.jpg",
+    "name": "Kota Banda Aceh",
+    "tags": [
+      "Sejarah",
+      "Religi",
+      "Museum",
+      "Rekreasi Keluarga",
+      "Belanja"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Aceh",
+    "ref": "kota-sabang",
+    "knownFor": "Kota Sabang di Aceh menawarkan wisata pantai, bahari, sejarah, danau. Daya tarik pilihan mencakup Pantai Iboih (perairan jernih dan terumbu karang); Pulau Rubiah (keanekaragaman bawah laut); Pantai Gapang (pantai dan ekosistem laut); Tugu Kilometer Nol (landmark geografis di ujung barat Indonesia); Pantai Sumur Tiga (pasir putih dan panorama laut). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Iboih_beach%2C_Sabang%2C_Aceh%3B_August_2010.jpg",
+    "name": "Kota Sabang",
+    "tags": [
+      "Pantai",
+      "Bahari",
+      "Sejarah",
+      "Danau"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "ref": "kota-makassar",
+    "knownFor": "Kota Makassar di Sulawesi Selatan menawarkan wisata sejarah, bahari, religi, pantai, museum. Daya tarik pilihan mencakup Pantai Losari (anjungan pesisir dan matahari terbenam); Fort Rotterdam (benteng dan sejarah Gowa serta kolonial); Museum La Galigo (koleksi sejarah dan budaya Sulawesi Selatan); Pulau Samalona (pulau kecil dan perairan tropis); Pulau Kodingareng Keke (pasir putih dan terumbu karang). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Pantai_Losari_Makassar.jpg",
+    "name": "Kota Makassar",
+    "tags": [
+      "Sejarah",
+      "Bahari",
+      "Religi",
+      "Pantai",
+      "Museum",
+      "Kuliner",
+      "Belanja"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sulawesi Selatan",
+    "ref": "kabupaten-toraja-utara",
+    "knownFor": "Kabupaten Toraja Utara di Sulawesi Selatan menawarkan wisata sejarah, alam, budaya, belanja, museum. Daya tarik pilihan mencakup Kete Kesu (tongkonan dan tradisi Toraja); Londa (situs pemakaman tradisional di tebing); Bori Kalimbuang (menhir dan tradisi megalitik); Batutumonga (panorama pegunungan dan sawah); Lolai (panorama awan dari perbukitan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kete%27_Kesu%27_Toraja.jpg",
+    "name": "Kabupaten Toraja Utara",
+    "tags": [
+      "Sejarah",
+      "Alam",
+      "Budaya",
+      "Belanja",
+      "Museum"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sulawesi Utara",
+    "ref": "kota-manado",
+    "knownFor": "Kota Manado di Sulawesi Utara menawarkan wisata bahari, sejarah, pantai, museum, religi. Daya tarik pilihan mencakup Pulau Bunaken (terumbu karang dan biodiversitas laut); Pulau Siladen (pantai pulau dan ekosistem laut); Pulau Manado Tua (pulau vulkanik dan perairan tropis); Pantai Malalayang (pesisir kota dan panorama laut); Jembatan Soekarno (landmark di kawasan pelabuhan). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Bunaken%2C_Manado%2C_Indonesia_-_panoramio.jpg",
+    "name": "Kota Manado",
+    "tags": [
+      "Bahari",
+      "Sejarah",
+      "Pantai",
+      "Museum",
+      "Religi",
+      "Wisata Perkotaan",
+      "Kuliner"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Kalimantan Timur",
+    "ref": "kota-balikpapan",
+    "knownFor": "Kota Balikpapan di Kalimantan Timur menawarkan wisata pantai, alam, satwa, belanja, rekreasi keluarga. Daya tarik pilihan mencakup Pantai Kemala (pesisir dan panorama laut); Pantai Melawai (pesisir dan suasana matahari terbenam); Pantai Lamaru (pantai dan pepohonan pesisir); Pantai Manggar Segarasari (pesisir dan rekreasi keluarga); Hutan Lindung Sungai Wain (hutan hujan dan konservasi). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/2018-05-03_Pantai_Kemala_Balikpapan.jpg",
+    "name": "Kota Balikpapan",
+    "tags": [
+      "Pantai",
+      "Alam",
+      "Satwa",
+      "Belanja",
+      "Rekreasi Keluarga"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Maluku",
+    "ref": "kota-ambon",
+    "knownFor": "Kota Ambon di Maluku menawarkan wisata pantai, sejarah, religi, museum, wisata perkotaan. Daya tarik pilihan mencakup Pantai Santai Latuhalat (pesisir dan pemandangan laut); Pantai Pintu Kota (tebing berlubang dan panorama laut); Pantai Namalatu (pesisir berbatu dan pemandangan laut); Pantai Amahusu (pesisir dan kehidupan masyarakat); Museum Siwalima (koleksi budaya dan sejarah Maluku). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pantai_Pintu_Kota.jpg",
+    "name": "Kota Ambon",
+    "tags": [
+      "Pantai",
+      "Sejarah",
+      "Religi",
+      "Museum",
+      "Wisata Perkotaan"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Papua Barat Daya",
+    "ref": "kabupaten-raja-ampat",
+    "knownFor": "Kabupaten Raja Ampat di Papua Barat Daya menawarkan wisata alam, bahari, budaya, pantai. Daya tarik pilihan mencakup Piaynemo (gugusan pulau karst dan panorama laut dari bukit); Kepulauan Wayag (pulau karst dan laguna tropis); Desa Wisata Arborek (kehidupan masyarakat pesisir dan kerajinan anyaman); Dermaga Yenbuba (terumbu karang dan ikan tropis); Desa Sawinggrai (kehidupan desa pesisir dan habitat burung cenderawasih). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Piaynemo%2C_Raja_Ampat_%2845710648355%29.jpg",
+    "name": "Kabupaten Raja Ampat",
+    "tags": [
+      "Alam",
+      "Bahari",
+      "Budaya",
+      "Pantai"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "province": "Sulawesi Tenggara",
+    "ref": "kabupaten-wakatobi",
+    "knownFor": "Kabupaten Wakatobi di Sulawesi Tenggara menawarkan wisata bahari, budaya, alam, pantai, danau. Daya tarik pilihan mencakup Pantai Cemara Wangi-Wangi (pasir pantai dan panorama Laut Banda); Pulau Hoga (terumbu karang dan pantai pulau); Desa Bajo Mola (rumah panggung dan budaya masyarakat Bajo); Desa Liya Togo (rumah adat dan sejarah setempat); Danau Sombano (danau air payau dan vegetasi pesisir). Pilihan kegiatan disesuaikan dengan kondisi dan aturan pengelola setempat.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sousu_Beach%2C_Wakatobi.jpg",
+    "name": "Kabupaten Wakatobi",
+    "tags": [
+      "Bahari",
+      "Budaya",
+      "Alam",
+      "Pantai",
+      "Danau",
+      "Petualangan",
+      "Sejarah"
+    ],
+    "embedding": {
+      "_values": []
+    }
+  }
+]
